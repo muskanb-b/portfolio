@@ -40,7 +40,7 @@ const Projects = () => {
       title: "Hosteller's Emporium",
       description: 'E-commerce platform for university students to buy and sell campus products with secure authentication and responsive UI.',
       tech: ['React', 'Node.js', 'CSS'],
-      github: 'https://github.com/muskanbandta23/Hosteller-s-Emporium'
+      github: 'https://github.com/muskanb-b/Hosteller-s-Emporium'
     },
   ]
 

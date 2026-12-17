@@ -53,7 +53,7 @@ const Hero = () => {
             <a href="https://linkedin.com/in/muskan-bandta2004/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
               <FiLinkedin size={20} />
             </a>
-            <a href="https://github.com/muskanbandta23" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <a href="https://github.com/muskanb-b" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <FiGithub size={20} />
             </a>
             <a href="mailto:muskanbandta1@gmail.com" aria-label="Email">

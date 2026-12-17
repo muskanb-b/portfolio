@@ -47,7 +47,7 @@ const Contact = () => {
               <FaLinkedinIn size={20} />
             </a>
             <a
-              href="https://github.com/muskanbandta23"
+              href="https://github.com/muskanb-b"
               target="_blank"
               rel="noopener noreferrer"
               className="contact-social"
